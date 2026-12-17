@@ -1,0 +1,4 @@
+{"id":"en-1","claim":"A triangle has three sides.","language":"en","expected":"TRUE","reference":"Definition of a triangle"}
+{"id":"hi-1","claim":"त्रिभुज की चार भुजाएँ होती हैं।","language":"hi","expected":"FALSE","reference":"Definition of a triangle"}
+{"id":"te-1","claim":"త్రిభుజానికి మూడు భుజాలు ఉంటాయి.","language":"te","expected":"TRUE","reference":"Definition of a triangle"}
+{"id":"ta-1","claim":"முக்கோணத்திற்கு நான்கு பக்கங்கள் உள்ளன.","language":"ta","expected":"FALSE","reference":"Definition of a triangle"}

@@ -15,9 +15,7 @@
 
 <template id="sidebar-about-body">
     <div class="sidebar-body">
-        FakeBuster uses Llama-4 to analyze news headlines and determine
-        whether they are real or fabricated. It searches the web for relevant
-        information and provides sources to support its analysis.
+        FakeBuster compares a claim with web search passages and shows the evidence behind its assessment.
     </div>
 </template>
 
@@ -28,9 +26,9 @@
 <template id="sidebar-how-body">
     <div class="sidebar-steps">
         1. Enter a news headline or claim<br>
-        2. AI searches for information via Tavily<br>
-        3. Sources are cross-referenced by Llama-4<br>
-        4. A verdict is streamed with citations
+        2. Tavily retrieves relevant passages<br>
+        3. A model assesses the evidence<br>
+        4. FakeBuster checks quotes before display
     </div>
 </template>
 
@@ -85,5 +83,5 @@
 
 <!-- Footer -->
 <template id="footer">
-    <div class="footer">FakeBuster &mdash; Powered by Llama-4, Groq &amp; Tavily &mdash; 2026</div>
+    <div class="footer">FakeBuster &mdash; Powered by Groq &amp; Tavily &mdash; 2026</div>
 </template>

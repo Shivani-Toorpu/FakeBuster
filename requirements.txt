@@ -1,7 +1,6 @@
-groq
-python-dotenv
-requests
-tavily-python
-streamlit
-webdriver-manager
-langdetect
+groq>=0.22,<2
+python-dotenv>=1.1,<2
+tavily-python>=0.5.4,<1
+streamlit>=1.44.1,<2
+langdetect==1.0.9
+pydantic>=2.11,<3

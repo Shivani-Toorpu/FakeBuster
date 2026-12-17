@@ -1,0 +1,2049 @@
+{
+  "model": "onnx-community/nli-deberta-v3-xsmall-ONNX",
+  "revision": "e8b96a58cbfed9e8d43932208db32a2a74a98e51",
+  "summary": {
+    "attempted": 200,
+    "failed": 0,
+    "confusion": {
+      "TRUE": {
+        "TRUE": 24,
+        "FALSE": 3,
+        "PARTIALLY TRUE": 0,
+        "INSUFFICIENT INFORMATION": 58
+      },
+      "FALSE": {
+        "TRUE": 9,
+        "FALSE": 10,
+        "PARTIALLY TRUE": 0,
+        "INSUFFICIENT INFORMATION": 66
+      },
+      "PARTIALLY TRUE": {
+        "TRUE": 0,
+        "FALSE": 0,
+        "PARTIALLY TRUE": 0,
+        "INSUFFICIENT INFORMATION": 0
+      },
+      "INSUFFICIENT INFORMATION": {
+        "TRUE": 6,
+        "FALSE": 3,
+        "PARTIALLY TRUE": 0,
+        "INSUFFICIENT INFORMATION": 21
+      }
+    },
+    "abstention_rate": 0.725,
+    "correct_per_attempt": 0.275,
+    "accuracy": 0.275,
+    "macro_f1": 0.27503885872458217,
+    "f1": {
+      "TRUE": 0.3870967741935484,
+      "FALSE": 0.19801980198019803,
+      "INSUFFICIENT INFORMATION": 0.24
+    },
+    "median_seconds": 1.0574668499757536,
+    "p95_seconds": 1.1875359000405297
+  },
+  "reference_cases": 196,
+  "reference_hits": 2,
+  "rows": [
+    {
+      "id": "averitec-dev-0",
+      "expected": "FALSE",
+      "predicted": "TRUE",
+      "seconds": 0.7225123000098392,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.1532262000255287
+    },
+    {
+      "id": "averitec-dev-6",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.120308900019154,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.513648599968292
+    },
+    {
+      "id": "averitec-dev-9",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1614768999861553,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.476131600094959
+    },
+    {
+      "id": "averitec-dev-1",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1082996999612078,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.8484600998926908
+    },
+    {
+      "id": "averitec-dev-7",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.191355500021018,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.240347799961455
+    },
+    {
+      "id": "averitec-dev-15",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0509537999751046,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 4.283929400029592
+    },
+    {
+      "id": "averitec-dev-2",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9924963000230491,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.773800300084986
+    },
+    {
+      "id": "averitec-dev-13",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0314031000016257,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.3890264999354258
+    },
+    {
+      "id": "averitec-dev-26",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0690088999690488,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.4716170000610873
+    },
+    {
+      "id": "averitec-dev-3",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9654242999386042,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.6061883000656962
+    },
+    {
+      "id": "averitec-dev-25",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0120239000534639,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.9518091999925673
+    },
+    {
+      "id": "averitec-dev-59",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "TRUE",
+      "seconds": 0.9681623999495059,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.8635911999735981
+    },
+    {
+      "id": "averitec-dev-4",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0437534999800846,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 5.177027799887583
+    },
+    {
+      "id": "averitec-dev-31",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 0.885787200066261,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.8782364000799134
+    },
+    {
+      "id": "averitec-dev-68",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1678654999705032,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.6492330000037327
+    },
+    {
+      "id": "averitec-dev-5",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0669405999360606,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.3269731000764295
+    },
+    {
+      "id": "averitec-dev-32",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0334021999733523,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.6334659000858665
+    },
+    {
+      "id": "averitec-dev-76",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1995242000557482,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.617315899929963
+    },
+    {
+      "id": "averitec-dev-8",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.124676400097087,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.937275500036776
+    },
+    {
+      "id": "averitec-dev-34",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1645437999395654,
+      "publishers": 5,
+      "reference": true,
+      "hit": true,
+      "search_seconds": 2.4777418000157923
+    },
+    {
+      "id": "averitec-dev-82",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "TRUE",
+      "seconds": 1.1031644999748096,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.6122506000101566
+    },
+    {
+      "id": "averitec-dev-12",
+      "expected": "FALSE",
+      "predicted": "FALSE",
+      "seconds": 1.049631500034593,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.0641369000077248
+    },
+    {
+      "id": "averitec-dev-36",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1867817000020295,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.084948700037785
+    },
+    {
+      "id": "averitec-dev-135",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "FALSE",
+      "seconds": 0.9586421999847516,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.0559972999617457
+    },
+    {
+      "id": "averitec-dev-14",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9637963999994099,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 4.3931392000522465
+    },
+    {
+      "id": "averitec-dev-42",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9337461000541225,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.6793023999780416
+    },
+    {
+      "id": "averitec-dev-142",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1775976000353694,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.8917323999339715
+    },
+    {
+      "id": "averitec-dev-16",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0657188000623137,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.8022423000074923
+    },
+    {
+      "id": "averitec-dev-53",
+      "expected": "TRUE",
+      "predicted": "FALSE",
+      "seconds": 1.0060508000897244,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.6053995999973267
+    },
+    {
+      "id": "averitec-dev-153",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0160575000336394,
+      "publishers": 5,
+      "reference": false,
+      "hit": false,
+      "search_seconds": 1.7561168000102043
+    },
+    {
+      "id": "averitec-dev-17",
+      "expected": "FALSE",
+      "predicted": "FALSE",
+      "seconds": 0.9197520000161603,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.5266737000783905
+    },
+    {
+      "id": "averitec-dev-57",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0938301999121904,
+      "publishers": 4,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.219897700008005
+    },
+    {
+      "id": "averitec-dev-183",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9685313999652863,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.680147200007923
+    },
+    {
+      "id": "averitec-dev-19",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1589262000052258,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.3707618000917137
+    },
+    {
+      "id": "averitec-dev-63",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.080139399971813,
+      "publishers": 5,
+      "reference": false,
+      "hit": false,
+      "search_seconds": 2.6658746999455616
+    },
+    {
+      "id": "averitec-dev-186",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1159751999657601,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.1413315000245348
+    },
+    {
+      "id": "averitec-dev-20",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.2033451999304816,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 0.29833560006227344
+    },
+    {
+      "id": "averitec-dev-66",
+      "expected": "TRUE",
+      "predicted": "FALSE",
+      "seconds": 0.714073000010103,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.1456055999733508
+    },
+    {
+      "id": "averitec-dev-192",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9108372000046074,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 4.388083400088362
+    },
+    {
+      "id": "averitec-dev-21",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1571922999573871,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 6.551052900031209
+    },
+    {
+      "id": "averitec-dev-75",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 0.9102884000167251,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.409229899989441
+    },
+    {
+      "id": "averitec-dev-206",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "TRUE",
+      "seconds": 1.0722053999779746,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 4.772495900047943
+    },
+    {
+      "id": "averitec-dev-22",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0557304999092594,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.168774800025858
+    },
+    {
+      "id": "averitec-dev-77",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.06363769993186,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.494539999985136
+    },
+    {
+      "id": "averitec-dev-209",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "TRUE",
+      "seconds": 1.1728117000311613,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.6791261999169365
+    },
+    {
+      "id": "averitec-dev-23",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.952618999988772,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 0.8816421999363229
+    },
+    {
+      "id": "averitec-dev-87",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1815284000476822,
+      "publishers": 3,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.807682599988766
+    },
+    {
+      "id": "averitec-dev-210",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.8557622999651358,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 4.105119799962267
+    },
+    {
+      "id": "averitec-dev-24",
+      "expected": "FALSE",
+      "predicted": "TRUE",
+      "seconds": 1.0759732000296935,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.804333099978976
+    },
+    {
+      "id": "averitec-dev-92",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.8061649000737816,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.5134578000288457
+    },
+    {
+      "id": "averitec-dev-220",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "FALSE",
+      "seconds": 0.9807684000115842,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.2690099000465125
+    },
+    {
+      "id": "averitec-dev-27",
+      "expected": "FALSE",
+      "predicted": "FALSE",
+      "seconds": 1.085694000008516,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 4.641742500010878
+    },
+    {
+      "id": "averitec-dev-93",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.8545807000482455,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.5945210000500083
+    },
+    {
+      "id": "averitec-dev-223",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9608024000190198,
+      "publishers": 5,
+      "reference": false,
+      "hit": false,
+      "search_seconds": 1.5142344000050798
+    },
+    {
+      "id": "averitec-dev-28",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0259431999875233,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.375237299944274
+    },
+    {
+      "id": "averitec-dev-98",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 1.1333066000370309,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.79645350005012
+    },
+    {
+      "id": "averitec-dev-225",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0223347999854013,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.9625127000035718
+    },
+    {
+      "id": "averitec-dev-29",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.2110145000042394,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.5073117000283673
+    },
+    {
+      "id": "averitec-dev-103",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0402358000865206,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.9724862999282777
+    },
+    {
+      "id": "averitec-dev-229",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0929599999217317,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.1614315999904647
+    },
+    {
+      "id": "averitec-dev-30",
+      "expected": "FALSE",
+      "predicted": "FALSE",
+      "seconds": 1.128978900029324,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.7772510999348015
+    },
+    {
+      "id": "averitec-dev-104",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1817493999842554,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.5658473999937996
+    },
+    {
+      "id": "averitec-dev-233",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "TRUE",
+      "seconds": 0.950532199931331,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.4952019000193104
+    },
+    {
+      "id": "averitec-dev-35",
+      "expected": "FALSE",
+      "predicted": "TRUE",
+      "seconds": 1.033566499943845,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.522160700056702
+    },
+    {
+      "id": "averitec-dev-110",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0789086999138817,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 5.771369900088757
+    },
+    {
+      "id": "averitec-dev-237",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1749380000401288,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.145394599996507
+    },
+    {
+      "id": "averitec-dev-37",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1718999000731856,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.6103627000702545
+    },
+    {
+      "id": "averitec-dev-113",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1352423999924213,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.5222547000739723
+    },
+    {
+      "id": "averitec-dev-241",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9637327999807894,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.2309905999572948
+    },
+    {
+      "id": "averitec-dev-38",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0391801999649033,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.741629399941303
+    },
+    {
+      "id": "averitec-dev-123",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1800898000365123,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.4205038000363857
+    },
+    {
+      "id": "averitec-dev-282",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9736459000268951,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.6316581999417394
+    },
+    {
+      "id": "averitec-dev-39",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9706810000352561,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.2611382000613958
+    },
+    {
+      "id": "averitec-dev-125",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 1.1606098000193015,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.958504099980928
+    },
+    {
+      "id": "averitec-dev-328",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1595656999852508,
+      "publishers": 4,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.9696532000089064
+    },
+    {
+      "id": "averitec-dev-40",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0877319999272004,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.118891799938865
+    },
+    {
+      "id": "averitec-dev-126",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0277654000092298,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.0993763000005856
+    },
+    {
+      "id": "averitec-dev-354",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "TRUE",
+      "seconds": 1.019720199983567,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.572954900097102
+    },
+    {
+      "id": "averitec-dev-41",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0137638000305742,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.858574299956672
+    },
+    {
+      "id": "averitec-dev-133",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0205909000942484,
+      "publishers": 4,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 4.220112100010738
+    },
+    {
+      "id": "averitec-dev-375",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0815586999524385,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.1166326000820845
+    },
+    {
+      "id": "averitec-dev-44",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.071897100075148,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.6083742000628263
+    },
+    {
+      "id": "averitec-dev-136",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9364203000441194,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.0178570999996737
+    },
+    {
+      "id": "averitec-dev-394",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "FALSE",
+      "seconds": 1.1478224999736995,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.8219089999329299
+    },
+    {
+      "id": "averitec-dev-45",
+      "expected": "FALSE",
+      "predicted": "FALSE",
+      "seconds": 0.9368329000426456,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.440727000008337
+    },
+    {
+      "id": "averitec-dev-138",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.2132803000276908,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.3446715000318363
+    },
+    {
+      "id": "averitec-dev-413",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1322612999938428,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.173401999985799
+    },
+    {
+      "id": "averitec-dev-46",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0592032000422478,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.081756600062363
+    },
+    {
+      "id": "averitec-dev-140",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 0.7662149999523535,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.6925297999987379
+    },
+    {
+      "id": "averitec-dev-428",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0859906000550836,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.0364183000056073
+    },
+    {
+      "id": "averitec-dev-48",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1926493999781087,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.5878309999825433
+    },
+    {
+      "id": "averitec-dev-144",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 1.1859422998968512,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.3412829000735655
+    },
+    {
+      "id": "averitec-dev-49",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0209601999958977,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.6832295999629423
+    },
+    {
+      "id": "averitec-dev-145",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9415110000409186,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.9178118000272661
+    },
+    {
+      "id": "averitec-dev-51",
+      "expected": "FALSE",
+      "predicted": "TRUE",
+      "seconds": 1.1285112999612466,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 5.4137383999768645
+    },
+    {
+      "id": "averitec-dev-146",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.2577294000657275,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.7663377000717446
+    },
+    {
+      "id": "averitec-dev-52",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9465431000571698,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.7120607000542805
+    },
+    {
+      "id": "averitec-dev-147",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.8190277999965474,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.5537524999817833
+    },
+    {
+      "id": "averitec-dev-54",
+      "expected": "FALSE",
+      "predicted": "TRUE",
+      "seconds": 1.1598601000150666,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.5573346000164747
+    },
+    {
+      "id": "averitec-dev-152",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0789586999453604,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.6335848999442533
+    },
+    {
+      "id": "averitec-dev-55",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0824333999771625,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.24418959999457
+    },
+    {
+      "id": "averitec-dev-155",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.174497100058943,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.573783400002867
+    },
+    {
+      "id": "averitec-dev-56",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.214210300007835,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.480007299920544
+    },
+    {
+      "id": "averitec-dev-156",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 0.8911670000525191,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.192483099992387
+    },
+    {
+      "id": "averitec-dev-61",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1589185999473557,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.3858159999363124
+    },
+    {
+      "id": "averitec-dev-158",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1794049000600353,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 4.051115900045261
+    },
+    {
+      "id": "averitec-dev-62",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0297970999963582,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.571986599941738
+    },
+    {
+      "id": "averitec-dev-161",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1599650999996811,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 4.761021899990737
+    },
+    {
+      "id": "averitec-dev-64",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1500776000320911,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.6364054000005126
+    },
+    {
+      "id": "averitec-dev-163",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.156037800014019,
+      "publishers": 5,
+      "reference": true,
+      "hit": true,
+      "search_seconds": 3.009176700026728
+    },
+    {
+      "id": "averitec-dev-65",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1657785999123007,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.053698100033216
+    },
+    {
+      "id": "averitec-dev-170",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 1.1284411000087857,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.884341900004074
+    },
+    {
+      "id": "averitec-dev-67",
+      "expected": "FALSE",
+      "predicted": "TRUE",
+      "seconds": 1.113567000022158,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.8793680999660864
+    },
+    {
+      "id": "averitec-dev-175",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.7442689000163227,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.6429067999124527
+    },
+    {
+      "id": "averitec-dev-69",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9792375999968499,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.2880712000187486
+    },
+    {
+      "id": "averitec-dev-181",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 1.0498000000370666,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.197556500090286
+    },
+    {
+      "id": "averitec-dev-70",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1234723998932168,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.034464299911633
+    },
+    {
+      "id": "averitec-dev-182",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.8905853000469506,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.3741008000215515
+    },
+    {
+      "id": "averitec-dev-71",
+      "expected": "FALSE",
+      "predicted": "TRUE",
+      "seconds": 1.1481503000250086,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.0572627000510693
+    },
+    {
+      "id": "averitec-dev-184",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 1.008054199977778,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.8114467000123113
+    },
+    {
+      "id": "averitec-dev-72",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.8933548999484628,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 4.38963450002484
+    },
+    {
+      "id": "averitec-dev-194",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 0.8566140000475571,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.7182725999737158
+    },
+    {
+      "id": "averitec-dev-74",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.158339299960062,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.3852026000386104
+    },
+    {
+      "id": "averitec-dev-195",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 1.0132073001004755,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.669976699980907
+    },
+    {
+      "id": "averitec-dev-78",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0068373000249267,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 6.720082600018941
+    },
+    {
+      "id": "averitec-dev-197",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 0.9203725999686867,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.6465175000485033
+    },
+    {
+      "id": "averitec-dev-79",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0669990999158472,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.044044400099665
+    },
+    {
+      "id": "averitec-dev-198",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9736595000140369,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.214359200093895
+    },
+    {
+      "id": "averitec-dev-80",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1515456999186426,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.0826243000337854
+    },
+    {
+      "id": "averitec-dev-199",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 0.9870912999613211,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.0714395999675617
+    },
+    {
+      "id": "averitec-dev-83",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9430386000312865,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.7894856000784785
+    },
+    {
+      "id": "averitec-dev-201",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1371476999484003,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.81151570007205
+    },
+    {
+      "id": "averitec-dev-84",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0959972999989986,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.0411677000811324
+    },
+    {
+      "id": "averitec-dev-202",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0648262000177056,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.6978117000544444
+    },
+    {
+      "id": "averitec-dev-85",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0652132000541314,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.6327836000127718
+    },
+    {
+      "id": "averitec-dev-203",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9613439999520779,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.281405200017616
+    },
+    {
+      "id": "averitec-dev-86",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.8594997000182047,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.7797113999258727
+    },
+    {
+      "id": "averitec-dev-204",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 0.970924700028263,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.9665964000159875
+    },
+    {
+      "id": "averitec-dev-88",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1424448000034317,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.782990299980156
+    },
+    {
+      "id": "averitec-dev-213",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0496455000247806,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.374744299915619
+    },
+    {
+      "id": "averitec-dev-89",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0998821000102907,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.3255197000689805
+    },
+    {
+      "id": "averitec-dev-214",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.139144100015983,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.322652000002563
+    },
+    {
+      "id": "averitec-dev-90",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1295862999977544,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.995520700002089
+    },
+    {
+      "id": "averitec-dev-215",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.072906499961391,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.5473983000265434
+    },
+    {
+      "id": "averitec-dev-91",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1739610999356955,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.0002429999876767
+    },
+    {
+      "id": "averitec-dev-217",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 0.7214993999805301,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.7789664999581873
+    },
+    {
+      "id": "averitec-dev-94",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0283898999914527,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.343662199913524
+    },
+    {
+      "id": "averitec-dev-219",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 1.0128799999365583,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.9157711000880226
+    },
+    {
+      "id": "averitec-dev-95",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.8781588000711054,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.150228700018488
+    },
+    {
+      "id": "averitec-dev-221",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.7315209000371397,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 747.9626817000099
+    },
+    {
+      "id": "averitec-dev-96",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1272530999267474,
+      "publishers": 4,
+      "reference": false,
+      "hit": false,
+      "search_seconds": 2.1120647999923676
+    },
+    {
+      "id": "averitec-dev-222",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.8192771999165416,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.3453564000083134
+    },
+    {
+      "id": "averitec-dev-97",
+      "expected": "FALSE",
+      "predicted": "TRUE",
+      "seconds": 1.0967726000817493,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.252753400010988
+    },
+    {
+      "id": "averitec-dev-228",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 0.881122599937953,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.4677843999816105
+    },
+    {
+      "id": "averitec-dev-99",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0253377000335604,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.8281486000632867
+    },
+    {
+      "id": "averitec-dev-235",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.8895259000128135,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.6441418000031263
+    },
+    {
+      "id": "averitec-dev-102",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1230456000193954,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.558925300021656
+    },
+    {
+      "id": "averitec-dev-255",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9573837000643834,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.5480385000118986
+    },
+    {
+      "id": "averitec-dev-105",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1875359000405297,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.121124600060284
+    },
+    {
+      "id": "averitec-dev-257",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 0.8523681999649853,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.5558303999714553
+    },
+    {
+      "id": "averitec-dev-106",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.149475899990648,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.539402600028552
+    },
+    {
+      "id": "averitec-dev-262",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.8889172000344843,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.459955499973148
+    },
+    {
+      "id": "averitec-dev-107",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9911515000276268,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.8588661999674514
+    },
+    {
+      "id": "averitec-dev-267",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9653738000197336,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 4.682629100047052
+    },
+    {
+      "id": "averitec-dev-108",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0412569000618532,
+      "publishers": 4,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.5613575999159366
+    },
+    {
+      "id": "averitec-dev-281",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 1.0388730999547988,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.467343600001186
+    },
+    {
+      "id": "averitec-dev-109",
+      "expected": "FALSE",
+      "predicted": "TRUE",
+      "seconds": 1.1727943000150844,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.7085048999870196
+    },
+    {
+      "id": "averitec-dev-286",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.8554760999977589,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.6974571000318974
+    },
+    {
+      "id": "averitec-dev-111",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1773662000196055,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.708356500021182
+    },
+    {
+      "id": "averitec-dev-289",
+      "expected": "TRUE",
+      "predicted": "FALSE",
+      "seconds": 1.0644629000453278,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.6287752999924123
+    },
+    {
+      "id": "averitec-dev-112",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1432555000064895,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.6450917000183836
+    },
+    {
+      "id": "averitec-dev-290",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 1.0780874999472871,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.0251550000393763
+    },
+    {
+      "id": "averitec-dev-114",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0299358000047505,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.403258900041692
+    },
+    {
+      "id": "averitec-dev-293",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1822361000813544,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.037886600010097
+    },
+    {
+      "id": "averitec-dev-116",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1319454000331461,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 4.420549200032838
+    },
+    {
+      "id": "averitec-dev-299",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.072072000009939,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.2036113999783993
+    },
+    {
+      "id": "averitec-dev-117",
+      "expected": "FALSE",
+      "predicted": "FALSE",
+      "seconds": 1.0592295000096783,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.425160799990408
+    },
+    {
+      "id": "averitec-dev-301",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.7506787000456825,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.5522505999542773
+    },
+    {
+      "id": "averitec-dev-118",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0263938000425696,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.5092257000505924
+    },
+    {
+      "id": "averitec-dev-305",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 1.0940466000465676,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.6106650999281555
+    },
+    {
+      "id": "averitec-dev-119",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.2105899999151006,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.6549171999795362
+    },
+    {
+      "id": "averitec-dev-308",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.7063757999567315,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.5237019000342116
+    },
+    {
+      "id": "averitec-dev-120",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9387634999584407,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.2217680000467226
+    },
+    {
+      "id": "averitec-dev-309",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.96702360000927,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.485661800019443
+    },
+    {
+      "id": "averitec-dev-121",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.8006895000580698,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.474888199940324
+    },
+    {
+      "id": "averitec-dev-310",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.917795000015758,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.099930200027302
+    },
+    {
+      "id": "averitec-dev-122",
+      "expected": "FALSE",
+      "predicted": "FALSE",
+      "seconds": 0.801750099984929,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.8145695000421256
+    },
+    {
+      "id": "averitec-dev-314",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.1240798000944778,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.3985894999932498
+    },
+    {
+      "id": "averitec-dev-124",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9782726999837905,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.4916223000036553
+    },
+    {
+      "id": "averitec-dev-319",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9458923999918625,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.5495340999914333
+    },
+    {
+      "id": "averitec-dev-127",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0914682999718934,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 4.703643999993801
+    },
+    {
+      "id": "averitec-dev-320",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 0.9590634999331087,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 3.167251299950294
+    },
+    {
+      "id": "averitec-dev-128",
+      "expected": "FALSE",
+      "predicted": "FALSE",
+      "seconds": 1.1052702999440953,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.1520934000145644
+    },
+    {
+      "id": "averitec-dev-323",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.0078812000574544,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 4.22727490006946
+    },
+    {
+      "id": "averitec-dev-129",
+      "expected": "FALSE",
+      "predicted": "FALSE",
+      "seconds": 1.0633613000391051,
+      "publishers": 4,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.4974861000664532
+    },
+    {
+      "id": "averitec-dev-327",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 1.2942754999967292,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.7288122999016196
+    },
+    {
+      "id": "averitec-dev-130",
+      "expected": "FALSE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.9764254000037909,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.7826311000389978
+    },
+    {
+      "id": "averitec-dev-330",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 0.93245969992131,
+      "publishers": 3,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.800730700022541
+    },
+    {
+      "id": "averitec-dev-131",
+      "expected": "FALSE",
+      "predicted": "FALSE",
+      "seconds": 1.1117430999875069,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 2.852635599905625
+    },
+    {
+      "id": "averitec-dev-337",
+      "expected": "TRUE",
+      "predicted": "TRUE",
+      "seconds": 0.8710307000437751,
+      "publishers": 5,
+      "reference": true,
+      "hit": false,
+      "search_seconds": 1.417719699908048
+    }
+  ]
+}

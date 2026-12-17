@@ -1,0 +1,185 @@
+{
+  "modes": {
+    "basic": {
+      "attempted": 3,
+      "failed": 1,
+      "confusion": {
+        "TRUE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "PARTIALLY TRUE": 0,
+          "INSUFFICIENT INFORMATION": 0
+        },
+        "FALSE": {
+          "TRUE": 0,
+          "FALSE": 1,
+          "PARTIALLY TRUE": 0,
+          "INSUFFICIENT INFORMATION": 0
+        },
+        "PARTIALLY TRUE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "PARTIALLY TRUE": 0,
+          "INSUFFICIENT INFORMATION": 0
+        },
+        "INSUFFICIENT INFORMATION": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "PARTIALLY TRUE": 0,
+          "INSUFFICIENT INFORMATION": 1
+        }
+      },
+      "abstention_rate": 0.5,
+      "correct_per_attempt": 0.6666666666666666,
+      "reference_cases": 2,
+      "sources_reference_hit_rate": 0.0,
+      "cited_reference_hit_rate": 0.0,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "f1": {
+        "FALSE": 1.0,
+        "INSUFFICIENT INFORMATION": 1.0
+      },
+      "median_seconds": 10.223982949974015,
+      "p95_seconds": 16.982289299950935,
+      "estimated_usd": 0.027998910000000002
+    },
+    "advanced": {
+      "attempted": 3,
+      "failed": 0,
+      "confusion": {
+        "TRUE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "PARTIALLY TRUE": 0,
+          "INSUFFICIENT INFORMATION": 1
+        },
+        "FALSE": {
+          "TRUE": 0,
+          "FALSE": 1,
+          "PARTIALLY TRUE": 0,
+          "INSUFFICIENT INFORMATION": 0
+        },
+        "PARTIALLY TRUE": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "PARTIALLY TRUE": 0,
+          "INSUFFICIENT INFORMATION": 0
+        },
+        "INSUFFICIENT INFORMATION": {
+          "TRUE": 0,
+          "FALSE": 0,
+          "PARTIALLY TRUE": 0,
+          "INSUFFICIENT INFORMATION": 1
+        }
+      },
+      "abstention_rate": 0.6666666666666666,
+      "correct_per_attempt": 0.6666666666666666,
+      "reference_cases": 3,
+      "sources_reference_hit_rate": 0.0,
+      "cited_reference_hit_rate": 0.0,
+      "accuracy": 0.6666666666666666,
+      "macro_f1": 0.5555555555555555,
+      "f1": {
+        "TRUE": 0.0,
+        "FALSE": 1.0,
+        "INSUFFICIENT INFORMATION": 0.6666666666666666
+      },
+      "median_seconds": 19.788550300057977,
+      "p95_seconds": 29.911152900080197,
+      "estimated_usd": 0.1507152
+    },
+    "semantic": {
+      "attempted": 0,
+      "failed": 0
+    }
+  },
+  "deep_vs": {
+    "basic": {
+      "paired": 2,
+      "deep_wins": 0,
+      "deep_losses": 0
+    },
+    "semantic": {
+      "paired": 0,
+      "deep_wins": 0,
+      "deep_losses": 0
+    }
+  },
+  "model": "openai/gpt-oss-120b",
+  "cases": 3,
+  "attempts": 6,
+  "failures": 1,
+  "tavily_credits": 21,
+  "all_attempts_estimated_usd": 0.17871411,
+  "attempts_by_case": [
+    {
+      "id": "averitec-dev-0",
+      "mode": "basic",
+      "expected": "FALSE",
+      "predicted": "FALSE",
+      "seconds": 16.982289299950935,
+      "prompt_tokens": 1755,
+      "completion_tokens": 337,
+      "credits": 1,
+      "estimated_usd": 0.00881842
+    },
+    {
+      "id": "averitec-dev-0",
+      "mode": "advanced",
+      "expected": "FALSE",
+      "predicted": "FALSE",
+      "seconds": 13.313709100009874,
+      "prompt_tokens": 2647,
+      "completion_tokens": 1178,
+      "credits": 6,
+      "estimated_usd": 0.04970989
+    },
+    {
+      "id": "averitec-dev-6",
+      "mode": "basic",
+      "expected": "TRUE",
+      "seconds": 31.608884899993427,
+      "status": null,
+      "validation": "Evidence inconsistent with verdict",
+      "reason": "InconsistentEvidence",
+      "prompt_tokens": 3310,
+      "completion_tokens": 1123,
+      "credits": 1,
+      "estimated_usd": 0.00988963
+    },
+    {
+      "id": "averitec-dev-6",
+      "mode": "advanced",
+      "expected": "TRUE",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 19.788550300057977,
+      "prompt_tokens": 2751,
+      "completion_tokens": 1938,
+      "credits": 6,
+      "estimated_usd": 0.05028381
+    },
+    {
+      "id": "averitec-dev-9",
+      "mode": "basic",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 3.4656765999970958,
+      "prompt_tokens": 1857,
+      "completion_tokens": 955,
+      "credits": 1,
+      "estimated_usd": 0.00929086
+    },
+    {
+      "id": "averitec-dev-9",
+      "mode": "advanced",
+      "expected": "INSUFFICIENT INFORMATION",
+      "predicted": "INSUFFICIENT INFORMATION",
+      "seconds": 29.911152900080197,
+      "prompt_tokens": 2894,
+      "completion_tokens": 2488,
+      "credits": 6,
+      "estimated_usd": 0.0507215
+    }
+  ]
+}

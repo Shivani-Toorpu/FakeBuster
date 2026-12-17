@@ -1,0 +1,14 @@
+*
+!requirements.txt
+!*.py
+!ui/
+ui/*
+!ui/*.py
+!ui/*.html
+!ui/*.png
+!ui/*.css
+!static/
+!static/release.txt
+!.streamlit/
+.streamlit/*
+!.streamlit/config.toml
